@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/setup-uv@v10.4.2
         with:
-          version: "0.13.17"
+          version: "0.14.0"
       - uses: actions/setup-node@v7
         with:
           node-version: 26
